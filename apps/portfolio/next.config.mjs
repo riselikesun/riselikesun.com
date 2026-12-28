@@ -11,6 +11,16 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/ajaia-walkthrough.mp4",
+        destination:
+          "https://ql38x5yvjggsnkzr.public.blob.vercel-storage.com/ajaia-walkthrough.mp4",
+        permanent: false,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
