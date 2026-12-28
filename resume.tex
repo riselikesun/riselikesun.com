@@ -1,0 +1,275 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, 
+    top=1.5cm, 
+    bottom=1.5cm, 
+    left=1.5cm, 
+    right=1.5cm, 
+    footskip=1.0cm, 
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Suraj Sharma Resume},
+    pdfauthor={Suraj Sharma},
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue,
+    anchorcolor=blue
+]{hyperref}
+\usepackage{bookmark}
+
+% Custom Colors
+\definecolor{primary}{HTML}{000000}
+\definecolor{linkcolor}{HTML}{0056b3}
+\hypersetup{urlcolor=linkcolor}
+
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+
+% Ensure generated PDF is machine readable / ATS parsable
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\raggedbottom
+
+% Formatting sections
+\titleformat{\section}{\Large\bfseries\color{primary}}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{1.5ex}{1ex}
+
+% Custom Commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{@{}l@{}}
+      \textbf{#1} \\
+      \textit{\small#2} \\
+      \if\relax\detokenize{#3}\relax\small #4\else\small #3 \\ \small #4\fi
+    \end{tabular*}\vspace{4pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \hspace{0.15in}%
+    \begin{tabular*}{\dimexpr1.0\textwidth-0.15in\relax}[t]{@{}l@{}}
+      \small\textbf{#1}\if\relax\detokenize{#2}\relax\else\ \hfill\textit{\small #2}\fi
+    \end{tabular*}
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}, nosep, itemsep=6pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*, labelindent=0.15in, labelsep=0.5em, nosep, itemsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{4pt}}
+\newcommand{\resumeProjectItemListStart}{\begin{itemize}[leftmargin=*, labelindent=0.30in, labelsep=0.5em, nosep, itemsep=2pt]}
+\newcommand{\resumeProjectItemListEnd}{\end{itemize}\vspace{4pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \textbf{\href{https://www.riselikesun.com/}{Suraj Sharma}}} \\ \vspace{5pt}
+    \small 
+    \href{mailto:suraj@riselikesun.com}{\raisebox{-0.2\height}\faEnvelope\ suraj@riselikesun.com} \quad $|$ \quad
+    \href{tel:+919641234516}{\raisebox{-0.2\height}\faPhone\ +91 9641234516} \quad $|$ \quad
+    \href{https://www.riselikesun.com/}{\raisebox{-0.2\height}\faGlobe\ riselikesun.com} \\ \vspace{3pt}
+    \href{https://linkedin.com/in/riselikesun}{\raisebox{-0.2\height}\faLinkedin\ linkedin.com/in/riselikesun} \quad $|$ \quad
+    \href{https://github.com/riselikesun}{\raisebox{-0.2\height}\faGithub\ github.com/riselikesun}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+Staff Web Developer and Full Stack Engineer with 7+ years of experience engineering scalable web applications and SaaS products used by over 50 million global users. Proven track record in leading cross-functional teams, driving cloud migrations, and building high-performance, AI-integrated platforms that directly impact revenue and organic growth. Expertise in modern frontend architecture and robust cloud-native backends.
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Staff Web Developer}
+      {Infoblox}
+      {Remote}
+      {Jan 2025 -- Aug 2025}
+      \resumeItemListStart
+        \resumeItem{Mentored a team of frontend and backend developers, conducting architectural reviews and enforcing strict code quality standards.}
+        \resumeItem{Architected and designed an agentic AI workflow for an internal tool using LangChain, LangGraph, and RAG to automatically generate highly optimized SEO meta details for blog content.}
+        \resumeItem{Established automated testing workflows and standardized deployment processes using robust CI/CD pipelines, significantly reducing production bugs and improving code quality.}
+        \resumeItem{Led the migration of core website functionality from a monolithic architecture to a modern, component-driven architecture using React and Gutenberg blocks, significantly improving development velocity and code maintainability.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Full Stack Engineer}
+      {QuillBot}
+      {Remote}
+      {Dec 2021 -- Sep 2024}
+      \resumeItemListStart
+        \resumeItem{Engineered and launched the AI Detector in just one week, it became an instant success, scaling to millions of users and ranking \#2 in Google Search within a month.}
+        \resumeItem{Rapidly developed the Plagiarism Checker, driving significant premium user acquisition and contributing to major business growth.}
+        \resumeItem{Delivered multiple crucial features for the core Paraphraser product that substantially enhanced overall user experience and retention.}
+      \resumeItemListEnd
+      \resumeProjectHeading{Paraphrasing Tool (50M+ Users)}{}
+      \resumeProjectItemListStart
+        \resumeItem{Defined and enforced frontend architecture, code quality standards, and engineering best practices across the team.}
+        \resumeItem{Mentored developers and maintained high code quality through rigorous pull request reviews and pair programming.}
+        \resumeItem{Monitored application health using Datadog during major releases, proactively identifying and resolving production issues.}
+        \resumeItem{Leveraged Amplitude product analytics to observe user behavior, championing UX improvements and driving data-informed feature development.}
+        \resumeItem{Led technical interviews and actively participated in scaling the engineering team.}
+        \resumeItem{Architected and deployed multilingual support for 22+ languages, successfully scaling the feature to millions of global users.}
+        \resumeItem{Optimized application performance and SEO, improving Core Web Vitals and increasing organic traffic through targeted code refactoring.}
+        \resumeItem{Ensured high-confidence deployments by strictly launching features behind A/B tests and feature flags.}
+      \resumeProjectItemListEnd
+      \resumeProjectHeading{AI Detector}{}
+      \resumeProjectItemListStart
+        \resumeItem{Developed and launched the AI Detector frontend within one week, ensuring pixel-perfect fidelity to Figma designs.}
+        \resumeItem{Collaborated closely with the ML research team to integrate in-house LLMs, achieving 95\% detection accuracy.}
+        \resumeItem{Engineered scalable, low-latency backend endpoints to integrate AI models efficiently under heavy load.}
+      \resumeProjectItemListEnd
+      \resumeProjectHeading{Plagiarism Checker}{}
+      \resumeProjectItemListStart
+        \resumeItem{Developed the Plagiarism Checker from scratch in under a month leveraging Copyleaks APIs.}
+        \resumeItem{Designed and developed robust APIs for tracking available credits, scan costs, and scan history.}
+        \resumeItem{Architected a comprehensive credit management and billing system integrating Chargebee and Copyleaks.}
+      \resumeProjectItemListEnd
+      \resumeProjectHeading{External Web Properties (Spinbot, smallseotools)}{}
+      \resumeProjectItemListStart
+        \resumeItem{Led full-stack development for high-traffic web properties such as Spinbot and smallseotools.com.}
+        \resumeItem{Architected and managed highly scalable, secure cloud infrastructure in Microsoft Azure.}
+        \resumeItem{Maintained strict code quality, robust security, and seamless feature delivery across all external properties.}
+        \resumeItem{Implemented technical SEO strategies that significantly improved organic search rankings and traffic.}
+      \resumeProjectItemListEnd
+
+    \resumeSubheading
+      {Full Stack Engineer}
+      {CloudCover Technologies}
+      {Remote}
+      {Jun 2021 -- Nov 2021}
+      \resumeItemListStart
+        \resumeItem{Designed and built a robust data ingestion module capable of handling both structured and unstructured data from diverse sources.}
+        \resumeItem{Integrated Google Colab and Jupyter Notebook directly into the dashboard, enabling seamless data analysis and model training in a single platform.}
+      \resumeItemListEnd
+      \resumeProjectHeading{DataPipes SaaS}{}
+      \resumeProjectItemListStart
+        \resumeItem{Created intuitive UI designs enabling rapid data center configuration and seamless multi-cloud data orchestration.}
+        \resumeItem{Developed a real-time data streaming interface featuring live pipeline monitoring, error highlighting, and intuitive data flow visualization.}
+      \resumeProjectItemListEnd
+
+    \resumeSubheading
+      {Engineering Team Lead}
+      {DataGrokr}
+      {Bangalore, India}
+      {Feb 2020 -- Jun 2021}
+      \resumeItemListStart
+        \resumeItem{Successfully completed the complex migration of 100+ critical applications and services to AWS.}
+        \resumeItem{Built strong client trust through technical excellence and communication, securing additional high-value projects for the company.}
+      \resumeItemListEnd
+      \resumeProjectHeading{QPC Migration (Verisk Insurance)}{}
+      \resumeProjectItemListStart
+        \resumeItem{Architected and executed a zero-downtime AWS migration strategy for over 100 legacy applications.}
+        \resumeItem{Acted as the primary technical liaison, managing client expectations, providing transparent updates, and resolving technical queries.}
+        \resumeItem{Led a cross-functional team of 6 developers, conducting rigorous code reviews, facilitating sprint planning, and driving technical execution.}
+        \resumeItem{Spearheaded the migration of on-premise infrastructure to a highly optimized AWS environment, reducing annual operational costs by 90\% (\$1M to \$100K) and improving revenue by 60\%.}
+        \resumeItem{Refactored legacy application code and optimized complex database stored procedures to ensure seamless performance in the cloud.}
+      \resumeProjectItemListEnd
+
+    \resumeSubheading
+      {Full Stack Engineer}
+      {DataGrokr}
+      {Bangalore, India}
+      {Apr 2018 -- Jan 2020}
+      \resumeItemListStart
+        \resumeItem{Engineered a unified, multifunctional platform that consolidated 100+ disparate tools into a single, cohesive application, significantly reducing manual data transfer and errors.}
+        \resumeItem{Architected and implemented secure RESTful APIs and optimized CI/CD pipelines to streamline deployments and reduce build times.}
+        \resumeItem{Led end-to-end development of client features, ensuring high reliability and comprehensive test coverage.}
+      \resumeItemListEnd
+      \resumeProjectHeading{Energy Resource Evaluation Tool (Wood Mackenzie)}{}
+      \resumeProjectItemListStart
+        \resumeItem{Built a robust library of responsive React components and Higher-Order Components (HOCs).}
+        \resumeItem{Designed and implemented secure, scalable RESTful API endpoints.}
+        \resumeItem{Optimized CI/CD pipelines to streamline deployments and reduce build times.}
+        \resumeItem{Translated complex client requirements into technical architecture from the ground up.}
+      \resumeProjectItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PERSONAL PROJECTS-----------
+\section{Personal Projects}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Auto Balancing Robot}
+      {Hardware: Arduino UNO, MPU6050, 2 motors, IC-L293D (motor driver)}
+      {}
+      {Jan 2018 -- Feb 2018}
+      \resumeItemListStart
+        \resumeItem{Built a self-balancing robot capable of balancing itself on two wheels placed in parallel.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Steganography}
+      {Tools: Android Studio, Java, XML}
+      {}
+      {Aug 2018 -- Oct 2018}
+      \resumeItemListStart
+        \resumeItem{Developed an Android application capable of concealing and retrieving files into/from an image using the LSB technique to store data in pixels.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {POV Display}
+      {Hardware: Arduino UNO, table fan, LEDs, battery}
+      {}
+      {Jan 2017 -- Feb 2017}
+      \resumeItemListStart
+        \resumeItem{Created a Persistence of Vision (POV) display using an Arduino UNO and LEDs attached to rotating fan blades to display characters.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Siliguri Institute of Technology}
+      {Bachelor of Technology Computer Science}
+      {Siliguri, India}
+      {Jun 2014 -- Jun 2018}
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}, nosep]
+    \small{\item{
+     \textbf{Languages}{: TypeScript, JavaScript, Python, C\#, GoLang, PHP, HTML5, CSS/SCSS, SQL} \\
+     \textbf{Frontend}{: React, Next.js, Vue.js, Tailwind CSS, Redux, GSAP, Framer Motion, Micro-frontends} \\
+     \textbf{Backend \& APIs}{: Node.js, Express.js, FastAPI, Flask, .NET Core, REST APIs} \\
+     \textbf{AI \& Machine Learning}{: Agentic AI, LangChain, LangGraph, RAG, OpenAI APIs, VectorDB (Pinecone)} \\
+     \textbf{Cloud \& DevOps}{: AWS (EC2, ECS, S3, Lambda), Azure, GCP, Docker, Kubernetes, CI/CD, Terraform} \\
+     \textbf{Databases}{: MySQL, PostgreSQL, MongoDB, Redis} \\
+     \textbf{Practices}{: System Design, TDD, Agile, A/B Testing, Feature Flags, Web Vitals Optimization, Technical SEO}
+    }}
+ \end{itemize}
+
+%-----------ACHIEVEMENTS & ADDITIONAL-----------
+\section{Achievements \& Additional}
+ \begin{itemize}[leftmargin=0.15in, label={}, nosep]
+    \small{\item{
+     \textbf{Achievements}{: Runner up in Department Coding competition (2017); Successfully Delivered three major projects (2018 - Present)} \\
+     \textbf{Spoken Languages}{: English (Full Professional), Hindi (Native/Bilingual)} \\
+     \textbf{Interests}{: AI, IOT, Robotics, Chess}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
+
